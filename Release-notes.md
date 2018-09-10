@@ -1,0 +1,22 @@
+# Release notes
+
+
+
+## V0.0.2 Card payments 2018-09-11
+
+* Change transaction records ideas can be added without the split property.
+
+* Adding flag on group `hasTransactions` to indicate if there are any transactions (for onboarding empty states)
+* Adding flag on group member `hasReceivingAccount` to indicate if the user has a receiving account setup.
+* Add property on user for `cards`
+* Add mutation to start peach add flow `userCardAddInitiate` (use the id with peach)
+* Add mutation remove user card `userCardRemove` (use the token from user.card.token)
+* Add query to get card add status after peach flow `userCardAddStatus`
+* Add mutation to start peach payment flow `transactionRecordInitiateCardSettlement` (check the reponse params for the peachID)
+* Add query to get peach settlement status after exiting peach flow `transactionRecordCardSettlementStatus`
+
+
+
+## V0.0.1
+
+* Initial release
