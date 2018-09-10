@@ -1,4 +1,4 @@
 Welcome to the kin.api.public wiki!
 
-[Invitations](userinvites)
-[Migration away from firebase](migrationfb)
+* [Invitations](User-invites)
+* [Migration away from firebase](Migration-from-firebase)
