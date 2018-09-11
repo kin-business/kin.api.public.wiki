@@ -2,9 +2,10 @@
 
 
 
-## V0.0.2 Card payments 2018-09-11
+## V0.0.2 Card payments 2018-09-12
 
-* Change transaction records ideas can be added without the split property.
+* Change transaction records. Ideas can be added without the split property.
+* Change groups are now returned with last created first.
 
 * Adding flag on group `hasTransactions` to indicate if there are any transactions (for onboarding empty states)
 * Adding flag on group member `hasReceivingAccount` to indicate if the user has a receiving account setup.
