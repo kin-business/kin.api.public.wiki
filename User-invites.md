@@ -14,3 +14,18 @@ With this in mind there are two ways to find the user invite after you made the 
 * Capture the correlationId
 * Send invite with 'correlationId'. This is because I reuse the random correlationId to make the public ID. This shortcut allow the invite to be sent without having to make another call.
 * The userInviteByPublicId call is when the invited customer is loaded and you as client want to check it the invite has been used and is still active.
+
+
+
+
+https://www.websequencediagrams.com/
+title How to invite member
+
+Mobile->Kin.Api: Call "groupAddMember"
+note right of Kin.Api: Create the public id to be used be invited customer.
+note right of Kin.Api: Create internal id for reference by sending user
+Kin.Api->Mobile: Return create result (as correlationId and internal-id as id)
+note right of Mobile: The correlation Id matches the\npublicId so you dont need to make\nthe "userInviteById" call
+Mobile->Kin.Api: Call "userInviteById" with the id from command result.
+Kin.Api->Mobile: Return full invite details.
+Mobile->Invited Member: Send link with public id
