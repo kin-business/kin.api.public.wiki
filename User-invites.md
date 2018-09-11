@@ -38,3 +38,12 @@ note right of Mobile: The correlation Id matches the\npublicId so you dont need 
 Mobile->Kin.Api: Call "userInviteById" with the id from command result.
 Kin.Api->Mobile: Return full invite details.
 Mobile->Invited Member: Send link with public id
+
+title How to accept invite
+
+note right of Mobile: User signed on with publicInviteLink
+Mobile->Kin.Api: Mutate "signUpAuthenticatedUser" with the publicId
+note right of Kin.Api: Api will sign up and link user\nbased on invite usage (only \nfirst invite usage will link the user)
+Mobile<->Kin.Api: Query "userInviteByPublicId" with the publicId
+note right of Mobile: If the link has not expired and the tried\nadd group is zero display popup to join group
+Mobile->Kin.Api: Mutate "acceptGroupInvite" if clicked yes
