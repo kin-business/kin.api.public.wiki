@@ -1,7 +1,8 @@
 # Peach payment
-
+## Flow
+![Flow](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgRmlyc3QgcGVhY2ggcGF5bWVudCAobm8gY2FyZCkKQXBwLT5BcGk6IGNhbGwgbXV0YXRpb24gYHRyYW5zYWN0aW9uUmVjb3JkSW5pdGlhdGVDYXJkU2V0dGxlbWVudGAKQXBpPC0-UGVhY2g6IAAdCCBhAGQICkFwaS0-QXBwOiByZXR1cm4gJ1AAgQAGUHJvdmlkZXJJZCcgdW5kZXIgY29tbWFuZCByZXNwb3NlIHBhcmFtZXRlcnMKAIEjBisAYAdIYW5kIG92ZXIgdG8AgVQHc2RrIHdpdGggAE0RCgpub3RlIHJpZ2h0IG9mIACBBwVXYWl0IGZvcgCCCgkAbwVuc2UKAIFFBS0-LQCBLAdzdWwAMQUAgUcIAIECBwCCKQpxdWVyeQCCHRMAghoOU3RhdHVzYCB0byBnZXQgcwAKBQCCLg5HAA8JAGQMAII6BQCBBwZSAIEeBWQAgWEGADkJAIM4CFEAgQMFdG8gAIMvCyByAIM2BSBhcyBub3JtYWwKCgoKCgo&s=napkin)
+## TransactionRecordInitiateCardSettlement
 ```
------------------------
 Query:  
 fragment commandData on Command {
         id,
@@ -32,6 +33,27 @@ Response:
   },
   "Errors": null
 }
+```
+## CardSettlementStatusContext
+```
+Query:
+ fragment  cardSettlementStatusData on CardSettlementStatusContext {code,description,state} query ($requestId: String!) { transactionRecordCardSettlementStatus( requestId:$requestId ) { ...cardSettlementStatusData } }
+
+Variables:
+{requestId:"2DD097007604F6CF5265444BC9FDBA5F.sbg-vm-tx01"}
+
+Response:
+{
+  "Data": {
+    "transactionRecordCardSettlementStatus": {
+      "code": "000.200.000",
+      "description": "transaction pending",
+      "state": "Pending"
+    }
+  },
+  "Errors": null
+}
+
 ```
 # Peach adding a card
 
