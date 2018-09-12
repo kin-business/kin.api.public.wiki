@@ -1,11 +1,11 @@
 # Release notes
 
-## V0.0.2.54 Bug fixes 2018-09-13
+## V0.0.2.49 Bug fixes 2018-09-13
 
 * Allow group information from the invite.
 * Fix bug where the total owed and owing just increased.
 
-## V0.0.2.53 Card payments 2018-09-12
+## V0.0.2.47 Card payments 2018-09-12
 
 * Change transaction records. Ideas can be added without the split property.
 * Change groups are now returned with last created first.
