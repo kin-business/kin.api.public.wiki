@@ -35,6 +35,9 @@ Response:
   "Errors": null
 }
 ```
+* Remember that the member who you are sending money to has to be a active user and has to have a bank account. (flag on `group=>members>hasReceivingAccount`)
+
+
 **CardSettlementStatusContext**
 ```
 Query:
