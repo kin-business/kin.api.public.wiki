@@ -109,5 +109,13 @@ Response:
 
 # Peach removing a card
 
+```
+mutation ($token: String!) { userCardRemove( token:$token ) { ...commandData }}
+```
+
 # Making payment with a existing card
+Just as before but now sending string array of card Tokens which can be found on the `user.cards[].token`
+```
+transactionRecordInitiateCardSettlement(groupId: $groupId, settlement: $settlement , cardTokens: $cardTokens ) 
+```
 
