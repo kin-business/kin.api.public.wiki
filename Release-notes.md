@@ -1,6 +1,3 @@
-# Release notes
-
-
 ## V0.0.2.57 Add group images 2018-09-14
 
 * Add `image` property to group. Image will be randomly selected for now on create.
