@@ -1,5 +1,11 @@
 # Release notes
 
+## V0.0.2.56 Bug fixes 2018-09-13
+
+* Fix issue where memebers that are only in invited state was returning `object not set to instance of an object`
+* Add `brand` to card.
+
+
 ## V0.0.2.49 Bug fixes 2018-09-13
 
 * Allow group information from the invite.
