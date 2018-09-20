@@ -1,3 +1,14 @@
+
+## V0.0.2.65 Adding card settlement stuff 2018-09-14
+
+* Add eft call for card settlement
+* Add `totalSettlement` to group summary
+
+## V0.0.2.57 Add group images 2018-09-14
+
+* Add `image` property to group. Image will be randomly selected for now on create.
+
+
 ## V0.0.2.57 Add group images 2018-09-14
 
 * Add `image` property to group. Image will be randomly selected for now on create.
