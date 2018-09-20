@@ -1,7 +1,7 @@
 Welcome to the kin.api.public wiki!
 
 * [Release notes](Release-notes)
-* [GraphQl- How we do it](Graphq-how-we-do-it)
+* [GraphQl- How we do it](GraphQL-flow-through-the-system.)
 
 
 * [Peach payments](Peach-payments)
