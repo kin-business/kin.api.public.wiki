@@ -1,5 +1,5 @@
 
-## V0.0.2.65 Adding card settlement stuff 2018-09-14
+## V0.0.2.65 Adding card settlement stuff 2018-09-20
 
 * Add eft call for card settlement
 * Add `totalSettlement` to group summary
