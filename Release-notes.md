@@ -1,4 +1,10 @@
 
+## V0.0.2.94 Show isInAppSettlements  2018-09-20
+
+* Add `isInAppSettlement` property to TransactionRecord.
+* More validation around readonly TransactionRecords.
+
+
 ## V0.0.2.65 Adding card settlement stuff 2018-09-20
 
 * Add eft call for card settlement
