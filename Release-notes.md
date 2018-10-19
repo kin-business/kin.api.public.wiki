@@ -1,5 +1,5 @@
 
-## V0.0.2.94 Show isInAppSettlements  2018-09-20
+## V0.0.2.94 Show isInAppSettlements  2018-10-19
 
 * Add `isInAppSettlement` property to TransactionRecord.
 * More validation around readonly TransactionRecords.
