@@ -1,4 +1,10 @@
 
+## V0.0.2.102 Fixed group validation 2018-10-19
+
+* Add _isExpired_ and _ExpiredReason_ to invite specification.
+* Better validation around accepting invites.
+* Better validation around groups.
+
 ## V0.0.2.94 Show isInAppSettlements  2018-10-19
 
 * Add `isInAppSettlement` property to TransactionRecord.
