@@ -1,5 +1,5 @@
 
-## V0.0.2.102 Fixed group validation 2018-10-19
+## V0.0.2.102 Fixed group validation 2018-10-29
 
 * Add _isExpired_ and _ExpiredReason_ to invite specification.
 * Better validation around accepting invites.
