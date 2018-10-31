@@ -1,3 +1,10 @@
+## Up and coming
+* Add `isAllowedToLeave`to group record to tell if the current user is allowed to leave this group.
+* Add mutation `groupLeave()` so that users can leave the group.
+* Add `purpose` field to group.
+* Add mutation `groupUpdate` to set and update purpose of the group.
+* Add purpose field mutation `groupCreate` to set purpose of the group on create.
+
 
 ## V0.0.2.102 Fixed group validation 2018-10-29
 
