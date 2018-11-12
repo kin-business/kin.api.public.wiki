@@ -1,4 +1,5 @@
-## Up and coming
+## V0.0.2.117 Adding group leave and remove 2018-11-12
+
 * Add `isAllowedToLeave`to group record to tell if the current user is allowed to leave this group.
 * Add mutation `groupMemberLeave()` so that users can leave the group.
 * Add `purpose` field to group.
@@ -6,6 +7,7 @@
 * Add purpose field mutation `groupCreate` to set purpose of the group on create.
 * Add mutation `groupRemove` to remove the group.
 * Add field to group `isAllowedToBeRemoved` check if the current user is allowed to remove the group.
+* Re-order members to have current user first then in alphabetical order.
 
 
 
