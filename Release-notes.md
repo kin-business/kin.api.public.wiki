@@ -1,3 +1,9 @@
+## Comming
+* Add `userActivitiesRecent` query to get users activities.
+* Add push notifications
+* Add pusher channels. 
+* Fix Balance not displaying correctly when changed amount and added member.
+
 ## V0.0.2.117 Adding group leave and remove 2018-11-12
 
 * Add `isAllowedToLeave`to group record to tell if the current user is allowed to leave this group.
