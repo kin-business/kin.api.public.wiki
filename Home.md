@@ -2,6 +2,7 @@ Welcome to the kin.api.public wiki!
 
 * [Release notes](Release-notes)
 * [GraphQl- How we do it](GraphQL-flow-through-the-system.)
+* [Realtime update push](Realtime-updated)
 
 
 * [Peach payments](Peach-payments)
