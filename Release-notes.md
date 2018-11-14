@@ -1,4 +1,4 @@
-## Comming
+## Coming
 * Add `userActivitiesRecent` query to get users activities.
 * Add push notifications
 * Add pusher channels. 
