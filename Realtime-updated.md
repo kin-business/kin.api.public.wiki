@@ -12,28 +12,41 @@ To subscribe to a channel you will need to build the name. Find the `channelId` 
 eg `{user.channelId}_{type}`
 
 ## Existing channels and events
-
-### Group
-
-Contains all updates that should update the group details.
+### Channel Group
+Contains all group events. Id should relate to Group.
 eg `xxxxxxxxxxxxxxxxx_group`
 
-Events
-* 'groupupdated',
-* 'groupmemberadded',
-* 'acceptgroupinvite',
-* 'groupupdated'
+*Events:*
+* `created` triggered when group created
+* `memberadded` triggered when group member added
+* `acceptgroupinvite` triggered when accept group invite
+* `updated` triggered when group updated
+* `invitedexitingmember` triggered when group invited exiting member
+* `removed` triggered when group removed
+* `memberleft` triggered when group member left
 
-### User
 
-Contains all updates that should update the group details.
+### Channel User
+Contains all group events. Id should relate to User.
 eg `xxxxxxxxxxxxxxxxx_user`
 
-Events
-* 'groupupdated',
-* 'groupmemberadded',
-* 'acceptgroupinvite',
-* 'groupupdated'
+*Events:*
+* `updated` triggered when user updated
+* `bankdetailremoved` triggered when user bank detail removed
+* `bankdetailupdateorcreated` triggered when user bank detail update or created
+* `cardremoved` triggered when user card removed
+* `invitecreated` triggered when user invite created
+* `pushtokenwasset` triggered when user push token was set
+* `signedup` triggered when user signed up
+
+
+### Channel UserActivity
+Contains all group events. Id should relate to UserActivity.
+eg `xxxxxxxxxxxxxxxxx_useractivity`
+
+*Events:*
+* `created` triggered when user activity created
+
 
 
 
