@@ -50,5 +50,13 @@ eg `xxxxxxxxxxxxxxxxx_useractivity`
 
 
 
+### Channel TransactionRecord
+Contains all transaction record events. Id should relate to TransactionRecord.
+eg `xxxxxxxxxxxxxxxxx_transactionrecord`
+
+*Events:*
+* `created` triggered when transaction record created
+* `updated` triggered when transaction record updated
+* `removed` triggered when transaction record removed
 
 
