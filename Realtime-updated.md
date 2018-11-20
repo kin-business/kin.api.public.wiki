@@ -12,7 +12,7 @@ To subscribe to a channel you will need to build the name. Find the `channelId` 
 eg `{user.channelId}_{type}`
 
 ## Existing channels and events
-### Channel Group
+## Channel Group
 Contains all group events. Id should relate to Group.
 eg `xxxxxxxxxxxxxxxxx_group`
 
@@ -21,13 +21,13 @@ eg `xxxxxxxxxxxxxxxxx_group`
 * `memberadded` triggered when group member added
 * `acceptgroupinvite` triggered when accept group invite
 * `updated` triggered when group updated
-* `invitedexitingmember` triggered when group invited exiting member
+* `invitedexistingmember` triggered when group invited existing member
 * `removed` triggered when group removed
 * `memberleft` triggered when group member left
 
 
 ### Channel User
-Contains all group events. Id should relate to User.
+Contains all user events. Id should relate to User.
 eg `xxxxxxxxxxxxxxxxx_user`
 
 *Events:*
@@ -41,13 +41,11 @@ eg `xxxxxxxxxxxxxxxxx_user`
 
 
 ### Channel UserActivity
-Contains all group events. Id should relate to UserActivity.
+Contains all user activity events. Id should relate to UserActivity.
 eg `xxxxxxxxxxxxxxxxx_useractivity`
 
 *Events:*
 * `created` triggered when user activity created
-
-
 
 
 ### Channel TransactionRecord
@@ -58,5 +56,3 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `created` triggered when transaction record created
 * `updated` triggered when transaction record updated
 * `removed` triggered when transaction record removed
-
-
