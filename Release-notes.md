@@ -1,7 +1,11 @@
 ## Coming
+
+## V0.0.2.141 Adding activity feed and push 2018-11-12
+
 * Add `userActivitiesRecent` query to get users activities.
 * Add push notifications
 * Add pusher channels. 
+* Add 'channelId' on 'me'. 
 * Fix Balance not displaying correctly when changed amount and added member.
 
 ## V0.0.2.117 Adding group leave and remove 2018-11-12
