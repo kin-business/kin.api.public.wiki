@@ -1,5 +1,11 @@
 ## Coming
 
+* Add `IsNotificationEnabled` to member on group. This will be true if the user has set the group notification as enabled.
+* Add mutation `groupMemberSetNotification`. Sending a `groupId` and the `isEnabled` flag will change the push status per member.
+* Add mutation `setPushToken`. This will enable push notification for the user. Please set the expireDate 6 months in future. Clients will be responsible for refreshing these tokens.
+
+
+
 IsNotificationEnabled
 ## V0.0.2.141 Adding activity feed and push 2018-11-12
 
