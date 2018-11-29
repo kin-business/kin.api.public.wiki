@@ -1,5 +1,6 @@
 ## Coming
 
+IsNotificationEnabled
 ## V0.0.2.141 Adding activity feed and push 2018-11-12
 
 * Add `userActivitiesRecent` query to get users activities.
