@@ -2,7 +2,9 @@
 
 * Add `IsNotificationEnabled` to member on group. This will be true if the user has set the group notification as enabled.
 * Add mutation `groupMemberSetNotification`. Sending a `groupId` and the `isEnabled` flag will change the push status per member.
-* Add mutation `setPushToken`. This will enable push notification for the user. Please set the expireDate 6 months in future. Clients will be responsible for refreshing these tokens.
+* Add mutation `setPushToken`. This will enable push notification for the user. Please set the `expireDate` 6 months in future. Clients will be responsible for refreshing these tokens.
+* Add mutation `unSetPushToken`. This will remove the token for the user.
+* Add list of tokens on user. See property `pushTokens`
 
 
 
