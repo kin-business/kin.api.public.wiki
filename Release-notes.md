@@ -9,7 +9,7 @@
 * Marked `groupRemove` as depreciated. Please use `groupLeave`.
 * Marked `isAllowedToBeRemoved` as depreciated. Please use `isAllowedToLeaveGroup`.
 * Update `groupLeave`, user allowed to leave group if he is the last active member.
-
+* Add on transaction there is now a property 'isLatestTransaction' with value true if it was the last transaction.
 
 ## V0.0.2.141 Adding activity feed and push 2018-11-12
 
