@@ -1,5 +1,7 @@
 ## Coming
 
+## V0.0.2.167 Adding push notifications 2018-12-10
+
 * Add `IsNotificationEnabled` to member on group. This will be true if the user has set the group notification as enabled.
 * Add mutation `groupMemberSetNotification`. Sending a `groupId` and the `isEnabled` flag will change the push status per member.
 * Add mutation `setPushToken`. This will enable push notification for the user. Apps can just send expired as null.
