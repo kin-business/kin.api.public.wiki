@@ -12,7 +12,7 @@ To subscribe to a channel you will need to build the name. Find the `channelId` 
 eg `{user.channelId}_{type}`
 
 ## Existing channels and events
-## Channel Group
+### Channel Group
 Contains all group events. Id should relate to Group.
 eg `xxxxxxxxxxxxxxxxx_group`
 
@@ -21,8 +21,8 @@ eg `xxxxxxxxxxxxxxxxx_group`
 * `memberadded` triggered when group member added
 * `acceptgroupinvite` triggered when accept group invite
 * `updated` triggered when group updated
+* `memberupdated` triggered when group member updated
 * `invitedexistingmember` triggered when group invited existing member
-* `removed` triggered when group removed
 * `memberleft` triggered when group member left
 
 
@@ -36,7 +36,6 @@ eg `xxxxxxxxxxxxxxxxx_user`
 * `bankdetailupdateorcreated` triggered when user bank detail update or created
 * `cardremoved` triggered when user card removed
 * `invitecreated` triggered when user invite created
-* `pushtokenwasset` triggered when user push token was set
 * `signedup` triggered when user signed up
 
 
@@ -56,3 +55,22 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `created` triggered when transaction record created
 * `updated` triggered when transaction record updated
 * `removed` triggered when transaction record removed
+
+
+### Activity feed types
+* `AcceptGroupInvite` triggered when accept group invite
+* `GroupCreated` triggered when group created
+* `GroupInvitedExistingMember` triggered when group invited existing member
+* `GroupMemberAdded` triggered when group member added
+* `GroupUpdated` triggered when group updated
+* `GroupMemberLeft` triggered when group member left
+* `UserSignedUp` triggered when user signed up
+* `UserBankDetailUpdateOrCreated` triggered when user bank detail update or created
+* `UserBankDetailRemoved` triggered when user bank detail removed
+* `UserUpdated` triggered when user updated
+* `UserInviteCreated` triggered when user invite created
+* `UserCardRemoved` triggered when user card removed
+* `TransactionRecordCreated` triggered when transaction record created
+* `TransactionRecordUpdated` triggered when transaction record updated
+* `TransactionRecordRemoved` triggered when transaction record removed
+
