@@ -1,5 +1,9 @@
 ## Coming
 
+* Add mutation `groupNudgeMember`. This allows member to be nudged for payment.
+* Add activity metadata properties[`requestByMemberId`, `requestFromMemberId`, `requestSide`] for the `RequestPaymentCreated` activity.
+
+
 ## V0.0.2.167 Adding push notifications 2018-12-10
 
 * Add `IsNotificationEnabled` to member on group. This will be true if the user has set the group notification as enabled.
