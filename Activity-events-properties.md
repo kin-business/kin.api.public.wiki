@@ -19,7 +19,7 @@ The transaction amount in cents
 ### Type: string
 ISO 4217 Currency Code for the amount
 
-## changes: 
+## changes
 ### Type: string
 In an activity, a recorded action that occurred
 
