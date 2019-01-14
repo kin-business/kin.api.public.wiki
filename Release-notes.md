@@ -2,7 +2,8 @@
 
 * Add mutation `groupNudgeMember`. This allows member to be nudged for payment.
 * Add activity metadata properties[`requestByMemberId`, `requestFromMemberId`, `requestAction`] for the `RequestPaymentCreated` activity.
-* Add mutation `UserUpdate` . This allows users to change their name.
+* Add mutation `userUpdate`. This allows users to change their name.
+* Add mutation `groupRemoveMember`. Allows a user to remove a member that is in a `NotInvited` or `Invited` state.
 
 ## V0.0.2.167 Adding push notifications 2018-12-10
 
