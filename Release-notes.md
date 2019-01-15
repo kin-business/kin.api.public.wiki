@@ -4,6 +4,7 @@
 * Add activity metadata properties[`requestByMemberId`, `requestFromMemberId`, `requestAction`] for the `RequestPaymentCreated` activity.
 * Add mutation `userUpdate`. This allows users to change their name.
 * Add mutation `groupRemoveMember`. Allows a user to remove a member that is in a `NotInvited` or `Invited` state.
+* Fix: Updated ErrorHandlingMiddleware to exclude FirebaseAuthMessages from log.
 
 ## V0.0.2.167 Adding push notifications 2018-12-10
 
