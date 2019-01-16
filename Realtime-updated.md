@@ -23,6 +23,7 @@ eg `xxxxxxxxxxxxxxxxx_group`
 * `updated` triggered when group updated
 * `memberupdated` triggered when group member updated
 * `invitedexistingmember` triggered when group invited existing member
+* `memberremoved` triggered when group member removed
 * `memberleft` triggered when group member left
 
 
@@ -63,6 +64,7 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `GroupInvitedExistingMember` triggered when group invited existing member
 * `GroupMemberAdded` triggered when group member added
 * `GroupUpdated` triggered when group updated
+* `GroupMemberRemoved` triggered when group member removed
 * `GroupMemberLeft` triggered when group member left
 * `UserSignedUp` triggered when user signed up
 * `UserBankDetailUpdateOrCreated` triggered when user bank detail update or created
