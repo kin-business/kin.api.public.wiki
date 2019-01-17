@@ -1,4 +1,4 @@
-## Coming
+## Currently on development environment.
 
 * Add mutation `groupRequestBankDetails`. This allows member to request bank details for payment.
 * Add mutation `groupNudgeMember`. This allows member to be nudged for payment.
