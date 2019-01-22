@@ -1,5 +1,8 @@
 ## Currently on development environment.
 
+
+## V0.0.2.213 Adding request for payment and bank details 2019-01-22
+
 * Add mutation `groupRequestBankDetails`. This allows member to request bank details for payment.
 * Add mutation `groupNudgeMember`. This allows member to be nudged for payment.
 * Add activity metadata properties[`requestByMemberId`, `requestFromMemberId`, `requestAction`] for the `RequestPaymentCreated` activity.
