@@ -1,5 +1,7 @@
 ## Currently on development environment.
-
+* Add `transactions` onto the graphQl group specification to contain all transactions for that group.
+* Add `myActivities` onto the graphQl group specification to contain all user activities for that group
+* Change the group list sort order to have the latest updated item first.
 
 ## V0.0.2.213 Adding request for payment and bank details 2019-01-22
 
