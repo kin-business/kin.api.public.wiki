@@ -1,4 +1,9 @@
 ## Currently on development environment.
+
+## V0.0.2.226 Change group order and fix to email 2019-01-30
+
+* Adding UI changes to email.
+* Bug fix when users are removed or leave we should expire all invites.
 * Add `transactions` onto the graphQl group specification to contain all transactions for that group.
 * Add `myActivities` onto the graphQl group specification to contain all user activities for that group
 * Change the group list sort order to have the latest updated item first.
