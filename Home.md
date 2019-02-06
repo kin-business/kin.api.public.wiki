@@ -10,3 +10,4 @@ Welcome to the kin.api.public wiki!
 * [Migration away from firebase](Migration-from-firebase)
 
 * [Activity Events Properties](Activity-events-properties)
+* [Dynamic deep linking](dynamic-deep-links)
