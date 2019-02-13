@@ -1,5 +1,7 @@
 ## Currently on development environment.
 
+* Add `syncId` to the 'createTransactionRecord' and  'updateTransactionRecord' mutations. When sending this syncId, only the first mutation for this Id will be actioned.
+
 ## V0.0.2.226 Change group order and fix to email 2019-01-30
 
 * Adding UI changes to email.
