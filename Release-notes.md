@@ -1,6 +1,12 @@
 ## Currently on development environment.
 
+
+## V0.0.2.238  Adding terraform  2019-02-20
+
+*  Adding terraform deployment scripts
+*  Fix production settings for peach. Fix the logging of status codes.
 * Add `syncId` to the 'createTransactionRecord' and  'updateTransactionRecord' mutations. When sending this syncId, only the first mutation for this Id will be actioned.
+*  Adding cors to the app API
 
 ## V0.0.2.226 Change group order and fix to email 2019-01-30
 
