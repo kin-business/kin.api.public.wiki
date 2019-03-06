@@ -1,5 +1,15 @@
 ## Currently on development environment.
-
+## 0.0.2.277  Upgrades for Admin System, Api Error Codes, Bugfixes  2019-03-06
+*  Adding dashboard metrics
+*  Validate responsible member and all members with a split size greater than 0 
+*  Adding warning message on known exceptions.
+*  Adding ability to mark user as removed using the admin system. 
+*  Adding daily summary report for groups. 
+*  Adding daily summary report for users.
+*  Adding daily summary report for kin system overview.
+*  Adding daily summary report for dashboard summary.
+*  Added google auth for admin system.
+*  Added error codes to known exceptions. 
 
 ## V0.0.2.238  Adding terraform  2019-02-20
 
