@@ -24,6 +24,7 @@ eg `xxxxxxxxxxxxxxxxx_group`
 * `memberupdated` triggered when group member updated
 * `invitedexistingmember` triggered when group invited existing member
 * `memberremoved` triggered when group member removed
+* `resetlinkdone` triggered when group reset link done
 * `memberleft` triggered when group member left
 
 
