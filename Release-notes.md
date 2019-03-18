@@ -3,8 +3,7 @@
 *  Resetting link if the group invite gets reset. 
 *  Adding user information to the connection.
 *  Added image upload
-*  Adding first interaction report report 
-*  Adding on create group add link 
+*  Adding first interaction report
 *  Adding inviting people via a share link to group 
 *  Adding campaign capability 
 
