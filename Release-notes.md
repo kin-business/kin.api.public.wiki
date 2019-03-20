@@ -1,5 +1,9 @@
-## 0.0.2.315  Fixed incorrect prod bucket name 2019-03-18
+## 0.0.2.321  Fixed group image upload activity feed
 ## Currently on development environment.
+* Group images and activity are not set when creating a group
+* Welcome activity message when joining or creating a group
+
+## 0.0.2.315  Fixed incorrect prod bucket name 2019-03-18
 *  Resetting link if the group invite gets reset. 
 *  Adding user information to the connection.
 *  Added image upload
