@@ -4,6 +4,7 @@
 * Adding `userImageUpdate` call to remove a current user image.
 * Adding api/users/{id}/image to upload a user image.
 * Adding `userInvitesWaitingConfirmation` call to to get list of invites for recipient users. Use the publicId on the response to accept group member invites.
+* Adding `declineGroupInvite` call. This allows a user to decline the group invite. If they do this it will no longer appear in their `userInvitesWaitingConfirmation` call.
 
 ## 0.0.2.321  Fixed group image upload activity feed
 * Group images and activity are not set when creating a group
