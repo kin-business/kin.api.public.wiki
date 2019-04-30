@@ -1,4 +1,8 @@
 ## Currently on development environment.
+
+
+## 0.0.2.351  Adding friends and user images  2019-04-29
+
 * Adding `userFriends` call to App API for getting friends of the current user.
 * Adding `groupAddMemberFromFriends` call to add a friend that has been invited in the past.
 * Adding `userImageUpdate` call to remove a current user image.
