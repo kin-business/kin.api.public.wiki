@@ -57,6 +57,8 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `created` triggered when transaction record created
 * `updated` triggered when transaction record updated
 * `removed` triggered when transaction record removed
+* `imageupdated` triggered when transaction record image updated
+* `imagesremoved` triggered when transaction record images removed
 
 
 ### Activity feed types
@@ -76,4 +78,6 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `TransactionRecordCreated` triggered when transaction record created
 * `TransactionRecordUpdated` triggered when transaction record updated
 * `TransactionRecordRemoved` triggered when transaction record removed
+* `TransactionRecordImageUpdated` triggered when transaction record image updated
+* `TransactionRecordImagesRemoved` triggered when transaction record images removed
 
