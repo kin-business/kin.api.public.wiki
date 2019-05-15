@@ -1,5 +1,17 @@
 ## Currently on development environment.
 
+## 0.0.2.397  Adding transaction images and more reporting 2019-05-15
+
+*  Fix: Truly active report
+*  Enable error logging on API gateway.
+*  Report: Adding user sessions report. 
+*  Report: Adding report for users using push notifications. 
+*  Report: Adding group summary report 
+*  Report: Update first interaction report, adding group by type name to report. 
+*  Report: Adding invited users to report.
+*  Revert "Added AccountHolderName to system"
+*  Adding image removal
+*  Added expense image upload
 
 ## 0.0.2.351  Adding friends and user images  2019-04-29
 
