@@ -1,5 +1,20 @@
 ## Currently on development environment.
 
+## 0.0.2.412  Move push notifications, pusher and emails out of the API calls and into their own lambda 2019-05-29
+
+*  Adding group member balance timestamp 
+*  Adding slow command notifications report
+*  Adding user invite index recommended by mongodb-cloud.
+*  Adding index on syncId
+*  Adding remove duplicate connection migration
+*  Increase the default limit for queries.
+*  Move push notifications, pusher and emails out of the API calls and into their own lambda 
+*  Remove deprecated API calls.
+*  Adding pre-built dynamic links 
+*  Adding allow members to be merged from admin system 
+*  Adding 404 result on failed images. Adding tests for failed results. 
+*  Added User Agent and Format Exception to validation errors 
+
 ## 0.0.2.397  Adding transaction images and more reporting 2019-05-15
 
 *  Fix: Truly active report
