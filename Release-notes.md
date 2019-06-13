@@ -1,5 +1,22 @@
 ## Currently on development environment.
 
+## 0.0.2.432  Update to allow card add changes. 2019-06-13
+*  Fix for account name required
+*  Adding admin user balances 
+*  Change slack channels again !
+*  Merge branch 'master' of https://github.com/kin-business/kin.api
+*  Fix slack logging channels.
+*  Adding call userCardAddRefreshStatus. 
+*  Hotfix for Connections when adding members. Requires further investigation
+*  Hotfix for AccountHolder Names
+*  Added Card Details 
+*  Adding user balance across groups 
+*  Lower casing image keys
+*  Adding logging to remove image handler for transactions
+*  Removed bad exception
+*  Throwing new error in PeachAddCardCallbackHandler
+*  Adding shopperResultUrl for peach register card requests.
+
 ## 0.0.2.412  Move push notifications, pusher and emails out of the API calls and into their own lambda 2019-05-29
 
 *  Adding group member balance timestamp 
