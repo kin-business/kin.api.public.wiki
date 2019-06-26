@@ -1,5 +1,29 @@
 ## Currently on development environment.
 
+## 0.0.2.464  Added Adhoc balances  2019-06-26
+
+*  Added Adhoc balances 
+*  Added check for invite used
+*  Added connection defaults to user balance summary 
+*  Adding activity feed lookup by friend 
+*  Adding ad hoc transactions 
+*  Adding balance call add tests and cleanup 
+*  Adding connection invites feature 
+*  Adding delta for groups 
+*  Adding direct connection invites 
+*  Adding direct connection invites requestedchanges 
+*  Adding more information when viewing the invite that was sent 
+*  Adding stop sending the real token for the card to the apps only send a id #88 
+*  Adding unauthorized response on bad login - issue #262 
+*  Fix for balances
+*  Fix for invites 
+*  Fix for user friend list builder not requiring group lookup.
+*  Fix issue where the update date on ghosts are not displayed correctly using graphQL
+*  Fix link to community.thekinapp.com to be help.thekinapp.com
+*  Fix payments report 
+*  Fix user activity feed 
+*  Fix user reference names on connection 
+
 ## 0.0.2.432  Update to allow card add changes. 2019-06-13
 *  Fix for account name required
 *  Adding admin user balances 
