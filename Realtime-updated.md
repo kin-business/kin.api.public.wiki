@@ -25,7 +25,9 @@ eg `xxxxxxxxxxxxxxxxx_group`
 * `invitedexistingmember` triggered when group invited existing member
 * `memberremoved` triggered when group member removed
 * `resetlinkdone` triggered when group reset link done
+* `membermerged` triggered when group member merged
 * `memberleft` triggered when group member left
+* `left` triggered when the current user leaves the group
 
 
 ### Channel User
@@ -38,6 +40,7 @@ eg `xxxxxxxxxxxxxxxxx_user`
 * `bankdetailupdateorcreated` triggered when user bank detail update or created
 * `cardremoved` triggered when user card removed
 * `invitecreated` triggered when user invite created
+* `connectionupdated` triggered when user connection updated
 * `signedup` triggered when user signed up
 
 
@@ -68,6 +71,8 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `GroupMemberAdded` triggered when group member added
 * `GroupUpdated` triggered when group updated
 * `GroupMemberRemoved` triggered when group member removed
+* `GroupMemberMerged` triggered when group member merged
+* `GroupMemberUpdated` triggered when group member updated
 * `GroupMemberLeft` triggered when group member left
 * `UserSignedUp` triggered when user signed up
 * `UserBankDetailUpdateOrCreated` triggered when user bank detail update or created
