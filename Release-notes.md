@@ -1,5 +1,45 @@
 ## Currently on development environment.
 
+## 0.0.2.517  Added GroupBalanceSummary  2019-07-19
+
+*  Added GroupBalanceSummary 
+*  Added tests and updated calculations 
+*  Adding #337 as user i would like to activity list text cleanup 
+*  Adding ad hoc group names to be generated  
+*  Adding auto accept ad hoc group invites on connection 
+*  Adding connection on invitee when connection accepted. 
+*  Adding connection reference for direct invite. 
+*  Adding directed to the new web app 
+*  Adding group type to group reference
+*  Adding image to group member when they are activated. 
+*  Adding image upload fix
+*  Adding member status on the balance call 
+*  Adding move to payments across groups 
+*  Adding random image when the group is created.
+*  Adding reserved_concurrent_executions till we resolve the mongo-db concurrency issue.
+*  Adding update nuget packages 
+*  Adding when date was sent as null set to valid date 
+*  Adding when inviting existing user on kin they should be added to group automatically 
+*  Adding zendesk auth endpoint 
+*  Allow ad hoc groups to be displayed on dev.
+*  Allow connection that have been merged to still use group invites. 
+*  Allow date null on transaction record. 
+*  Always sent the creater an activity feed item.
+*  Bugs/fix issues around ad hoc groups 
+*  Cleanup the first split when building name.
+*  Cleanup the reference.
+*  Fix card remove issue where token changed.
+*  Fix card remove issue where token changed. 
+*  Fix for empty properties.
+*  Fix has HasReceivingAccount account to be populated on creating new ad hoc member. 
+*  Fix logging appender after nuget update.
+*  Fix short name test.
+*  Fix the app origin settings.
+*  Fix the embedded file issue.
+*  Fix Total Balance Calculations 
+*  Fix kin payment references 
+
+
 ## 0.0.2.464  Added Adhoc balances  2019-06-26
 
 *  Added Adhoc balances 
