@@ -1,5 +1,15 @@
 ## Currently on development environment.
 
+## 0.0.2.543  Adding net settle. 2019-08-08
+
+*  Adding android fallback link.
+*  Adding cache loading on group create.
+*  Adding net settlement in group 
+*  Adding nudge connection 
+*  Adding pay a connection across groups in app 
+*  Adding user and group detail report 
+*  Apply simplified balance from the source balances.
+
 ## 0.0.2.517  Added GroupBalanceSummary  2019-07-19
 
 *  Added GroupBalanceSummary 
