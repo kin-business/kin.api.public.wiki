@@ -64,6 +64,16 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `imagesremoved` triggered when transaction record images removed
 
 
+### Channel Commenting
+Contains all commenting events. Id should relate to Commenting.
+eg `xxxxxxxxxxxxxxxxx_commenting`
+
+*Events:*
+* `commentcreated` triggered when comment created
+* `commentupdated` triggered when comment updated
+* `commentremoved` triggered when comment removed
+
+
 ### Activity feed types
 * `AcceptGroupInvite` triggered when accept group invite
 * `GroupCreated` triggered when group created
@@ -85,4 +95,5 @@ eg `xxxxxxxxxxxxxxxxx_transactionrecord`
 * `TransactionRecordRemoved` triggered when transaction record removed
 * `TransactionRecordImageUpdated` triggered when transaction record image updated
 * `TransactionRecordImagesRemoved` triggered when transaction record images removed
+
 
