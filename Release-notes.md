@@ -1,5 +1,13 @@
 ## Currently on development environment.
 
+## 0.0.2.568  Add commenting  2019-08-21 
+
+*  Adding comment api #373
+*  Adding engagement emails reports 
+*  Bug - duplicate memberId when re-inviting member that has already left 
+*  Bug - in app settlement fix no batch id flag.
+*  Update to use simplified balances on the balance calculator.
+
 ## 0.0.2.543  Adding net settle. 2019-08-08
 
 *  Adding android fallback link.
