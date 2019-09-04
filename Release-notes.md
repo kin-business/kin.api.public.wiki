@@ -1,5 +1,11 @@
 ## Currently on development environment.
 
+## 0.0.2.582  Adding reporting service  2019-09-04
+
+*  Adding filter sns messages 
+*  Adding reporting service
+*  Update the auth call. It should return json object. 
+
 ## 0.0.2.568  Add commenting  2019-08-21 
 
 *  Adding comment api #373
