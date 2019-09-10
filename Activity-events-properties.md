@@ -11,6 +11,10 @@ Uniquely describes a transaction record in the Kin System
 ### Type: oneOf[paid, planned, settle]
 Defines the current state of a transaction between parties
 
+## flow
+Type: oneOf[income, expense]
+Defines if the transaction causes the users balance to be affected and in what capacity
+
 ## amountCents
 ### Type: number
 The transaction amount in cents
