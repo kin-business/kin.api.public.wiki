@@ -42,7 +42,6 @@ eg `xxxxxxxxxxxxxxxxx_user`
 * `invitecreated` triggered when user invite created
 * `connectionupdated` triggered when user connection updated
 * `signedup` triggered when user signed up
-* `activitymarkedasseen` triggered when user activity marked as seen
 
 
 ### Channel UserActivity
@@ -51,6 +50,7 @@ eg `xxxxxxxxxxxxxxxxx_useractivity`
 
 *Events:*
 * `created` triggered when user activity created
+* `markedasseen` triggered when user activity marked as seen
 
 
 ### Channel TransactionRecord
@@ -96,4 +96,3 @@ eg `xxxxxxxxxxxxxxxxx_commenting`
 * `TransactionRecordRemoved` triggered when transaction record removed
 * `TransactionRecordImageUpdated` triggered when transaction record image updated
 * `TransactionRecordImagesRemoved` triggered when transaction record images removed
-
