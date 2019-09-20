@@ -1,5 +1,23 @@
 ## Currently on development environment.
 
+## 0.0.2.601 Add global activity feed 2019-09-19
+
+*  Add ActivityType to User Activity, deprecate EventType and Icon (#408)
+*  Add comment created activity feed and send push notification (#407)
+*  Add Flow to User Activity Event's parameters (#411)
+*  Add noImage property to Welcome to Feed item (#421)
+*  Adding a graphql call to get dynamic links. (#416)
+*  Adding attached to id to the push notification meta data. (#410)
+*  Adding changes to seen flag and correcting flow direction for settlements (#424)
+*  Adding mark as seen call for activity feed (#412)
+*  Adding update iac to use shared tfvars (#413)
+*  Fix Adding new seen date field to maintain backwards compatibility (#420)
+*  Fix ContainsMember to not throw exception when no split was specified. (#417)
+*  Fix mark as seen not marking all activities (#419)
+*  Move from kinapp.com to kin.me (#409)
+*  Seen date should be date time not just date. (#418)
+*  Update Activity Feeds according to Notifications doc (#415)
+
 ## 0.0.2.582  Adding reporting service  2019-09-04
 
 *  Adding filter sns messages 
