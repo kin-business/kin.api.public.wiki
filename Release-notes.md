@@ -1,5 +1,17 @@
 ## Currently on development environment.
 
+## 0.0.2.618  Adding settlement across groups notifications (#445) 2019-10-07
+
+*  Adding create group with members and a transaction (#445)
+*  Adding graphql unified logging (#427)
+*  Adding settlement across groups notifications (#434)
+*  Adding standard for building friend (#442)
+*  Change connection nudge email body and subject (#437)
+*  Fix connection nudge email test. (#438)
+*  Fix duplicate friends when group members have same userId. (#443)
+*  Look up fromConnectionId in active groups when marking as paid with contact. (#439)
+*  Use instigator as ByUser in both mark as paid activity feed events (#444)
+
 ## 0.0.2.601 Add global activity feed 2019-09-19
 
 *  Add ActivityType to User Activity, deprecate EventType and Icon (#408)
