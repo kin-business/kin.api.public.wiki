@@ -1,5 +1,10 @@
 ## Currently on development environment.
 
+## 0.0.2.635  Auto invite invited members if they already accepted invites. (#464) 2019-10-21
+
+*  Auto invite invited members if they already accepted invites. (#464)
+*  Migrate transactions to SQL (#466)
+
 ## 0.0.2.618  Adding settlement across groups notifications (#445) 2019-10-07
 
 *  Adding create group with members and a transaction (#445)
